@@ -20,13 +20,7 @@ Hey, I'm Rohit 👋
   <img src="https://img.shields.io/badge/Bioinformatics-exploring-2E8B57?style=for-the-badge" />
 
 ### 🚀 Featured project
-
-## 🚀 Featured project
-
-| 🧬 [dna_rna_analyzer](https://github.com/rohitsinku360/dna_rna_analyzer) |
-|---|
-
-A simple Python tool to analyze DNA sequences.
+""DNA RNA Analyzer" (https://github-readme-stats.vercel.app/api/pin/?username=rohitsinku360&repo=dna_rna_analyzer&show_owner=true&theme=github_dark)" (https://github.com/rohitsinku360/dna_rna_analyzer)
 
 
 ### 🌐 Find me here
