@@ -21,7 +21,7 @@ Hey, I'm Rohit 👋
 
 ### 🚀 Featured project
 
-**🧬 [simple-dna-analyzer](https://github.com/rohitsinku360/simple-dna-analyzer)**
+**🧬 https://github.com/rohitsinku360/dna_rna_analyzer**
 
 A simple Python tool to analyze DNA sequences.
 
