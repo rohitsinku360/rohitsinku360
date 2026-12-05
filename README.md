@@ -19,8 +19,28 @@ Hey, I'm Rohit 👋
   <img src="https://img.shields.io/badge/Python-learning-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Bioinformatics-exploring-2E8B57?style=for-the-badge" />
 
-### 🚀 Featured project
-"DNA RNA Analyzer" (https://github-readme-stats.vercel.app/api/pin/?username=rohitsinku360&repo=dna_rna_analyzer&theme=github_dark)
+## 🧬 Featured Project: DNA/RNA Analyzer
+
+<div align="center">
+
+<a href="https://github.com/rohitsinku360/dna_rna_analyzer">
+  <img
+    src="https://github-readme-stats.vercel.app/api/pin/?username=rohitsinku360&repo=dna_rna_analyzer&theme=tokyonight&hide_border=true"
+    alt="DNA RNA Analyzer Repository Card"
+  />
+</a>
+
+### 🔬 DNA/RNA Analyzer
+Analyze biological sequences, perform transcription and translation workflows, and explore bioinformatics concepts through an interactive application.
+
+<p>
+  <a href="https://github.com/rohitsinku360/dna_rna_analyzer">
+    <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+</div>
+
 
 
 ### 🌐 Find me here
