@@ -21,7 +21,10 @@ Hey, I'm Rohit 👋
 
 ### 🚀 Featured project
 
-**🧬 https://github.com/rohitsinku360/dna_rna_analyzer**
+**🧬 | 🧬 [dna_rna_analyzer](https://github.com/rohitsinku360/dna_rna_analyzer) |
+|---|
+| This analyzer reads fasta file and returns various output. |
+| 🐍 Python · DNA → RNA · GC content · Reverse complement |**
 
 A simple Python tool to analyze DNA sequences.
 
