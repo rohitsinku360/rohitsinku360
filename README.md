@@ -10,7 +10,7 @@ Hey, I'm Rohit 👋
 
 - 🔬 Zoology student exploring Biology, Mathematics & Computing
 - 🐍 Currently learning Python
-- 🧪 Built my first project: a Simple DNA Analyzer
+- 🧪 Built my first project: a Simple DNA RNA Analyzer
 - 🌱 Exploring Bioinformatics and scientific computing
 
 🛠️ Currently learning
