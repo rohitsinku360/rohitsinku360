@@ -13,7 +13,7 @@ Hey, I'm Rohit 👋
 🧬 A little about me
 
 - 🔬 2nd year BSc Zoology (Hons with Research) student at St. Xavier's College, Ranchi
-- 🐍 Building my own bioinformatics tools in Python, without Biopython
+- 🐍 Building my own bioinformatics tools in Python
 - 🧪 Fetch sequences from NCBI, translate CDS, compare genes across species
 - 🎯 Goal: become a bioinformatician
 
