@@ -21,7 +21,11 @@ Hey, I'm Rohit 👋
 
 🔭 Current project
 
-### [DNA RNA Analyzer](https://github.com/rohitsinku360/dna_rna_analyzer)
+<p align="center">
+  <a href="https://github.com/rohitsinku360/dna_rna_analyzer">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=rohitsinku360&repo=dna_rna_analyzer&theme=tokyonight" />
+  </a>
+</p>
 
 Custom-built Python tools to analyze DNA sequences:
 
