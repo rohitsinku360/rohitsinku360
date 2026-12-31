@@ -23,18 +23,24 @@ Hey, I'm Rohit 👋
 
 ### [DNA RNA Analyzer](https://github.com/rohitsinku360/dna_rna_analyzer)
 
-Custom-built Python tools to analyze DNA sequences:
+Custom-built Python tools to analyze DNA sequences, without using Biopython:
 
 - Fetch a sequence from NCBI by accession number, with CDS start and stop
 - Base count, GC content, reverse complement, DNA to RNA
 - Translate a CDS into protein using a standard codon table
-- Compare the HBB protein across species and plot the similarity
+- Compare the HBB protein across 10 species and plot the similarity in descending order
 
 Using it, I found that the human and chimpanzee HBB gene differ by only **1 base out of 444**, and the protein is **100% identical**.
 
 | Species | HBB similarity with human |
 |---|---|
 | Chimpanzee | 100.00% |
+| Monkey | 94.56% |
+| Rabbit | 90.48% |
+| Dog | 89.80% |
+| Pig | 85.03% |
+| Horse | 83.67% |
+| Rat | 81.63% |
 | Mouse | 80.27% |
 | Chicken | 69.39% |
 | Zebrafish | 49.66% |
