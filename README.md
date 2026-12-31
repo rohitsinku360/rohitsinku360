@@ -14,7 +14,7 @@ Hey, I'm Rohit 👋
 
 - 🔬 2nd year BSc Zoology (Hons with Research) student at St. Xavier's College, Ranchi
 - 🐍 Building my own bioinformatics tools in Python
-- 🧪 Fetch sequences from NCBI, translate CDS, compare genes across species
+- 🧪 Fetched sequences from NCBI, translated CDS, compared genes across species
 - 🎯 Goal: become a bioinformatician
 
 ---
