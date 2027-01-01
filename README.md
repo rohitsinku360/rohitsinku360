@@ -48,6 +48,10 @@ Using it, I found that the human and chimpanzee HBB gene differ by only **1 base
 
 <p align="center"><img src="https://komarev.com/ghpvc/?username=rohitsinku360&color=2DD4BF&style=flat-square&label=Profile+views" /></p>
 
+## Contribution Graph
+
+<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=rohitsinku360&theme=tokyo-night&hide_border=true" /></p>
+
 ## Find me here
 
 <p align="center">
