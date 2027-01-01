@@ -1,7 +1,7 @@
 Hey, I'm Rohit 👋
 
 <p align="center">
-  <img src="banner.svg" />
+  <img src="banner.gif" />
 </p>
 
 ---
