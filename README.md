@@ -28,20 +28,9 @@ Custom-built Python tools to analyze DNA sequences, without using Biopython:
 
 Using it, I found that the human and chimpanzee HBB gene differ by only **1 base out of 444**, and the protein is **100% identical**.
 
-| Species | HBB similarity with human |
-|---|---|
-| Chimpanzee | 100.00% |
-| Monkey | 94.56% |
-| Rabbit | 90.48% |
-| Dog | 89.80% |
-| Pig | 85.03% |
-| Horse | 83.67% |
-| Rat | 81.63% |
-| Mouse | 80.27% |
-| Chicken | 69.39% |
-| Zebrafish | 49.66% |
-
----
+<p align="center">
+  <img src="table.gif" width="500" />
+</p>
 
 🛠️ Tools I use
 
