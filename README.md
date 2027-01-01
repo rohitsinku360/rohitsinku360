@@ -1,7 +1,7 @@
 Hey, I'm Rohit 👋
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2000&pause=800&color=2DD4BF&center=true&vCenter=true&width=600&lines=Biology;Math;Code;Biology+%7C+Math+%7C+Code" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,3,6&height=180&section=header&text=Biology%20%7C%20Math%20%7C%20Code&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" />
 </p>
 
 <p align="center">
