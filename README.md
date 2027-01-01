@@ -1,7 +1,9 @@
 Hey, I'm Rohit 👋
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,3,6&height=180&section=header&text=Biology%20%7C%20Math%20%7C%20Code&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" />
+  <img src="https://img.shields.io/badge/Biology-2DD4BF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Math-818CF8?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Code-F472B6?style=for-the-badge" />
 </p>
 
 <p align="center">
