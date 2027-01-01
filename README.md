@@ -1,9 +1,7 @@
 Hey, I'm Rohit 👋
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Biology-2DD4BF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Math-818CF8?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Code-F472B6?style=for-the-badge" />
+  <img src="banner.svg" />
 </p>
 
 <p align="center">
