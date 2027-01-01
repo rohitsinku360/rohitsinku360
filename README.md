@@ -4,10 +4,6 @@ Hey, I'm Rohit 👋
   <img src="banner.svg" />
 </p>
 
-<p align="center">
-  <i>Curious about nature. Interested in logic. Learning through code.</i>
-</p>
-
 ---
 
 🧬 A little about me
