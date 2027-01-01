@@ -42,9 +42,11 @@ Using it, I found that the human and chimpanzee HBB gene differ by only **1 base
 - Data visualization with matplotlib
 - Statistics and probability
 
-## GitHub Stats
+## GitHub Streak
 
-<p align="center"><img src="https://github-readme-stats.vercel.app/api?username=rohitsinku360&show_icons=true&theme=tokyonight&hide_border=true" /></p>
+<p align="center"><img src="https://streak-stats.demolab.com?user=rohitsinku360&theme=tokyonight&hide_border=true" /></p>
+
+<p align="center"><img src="https://komarev.com/ghpvc/?username=rohitsinku360&color=2DD4BF&style=flat-square&label=Profile+views" /></p>
 
 ## Find me here
 
